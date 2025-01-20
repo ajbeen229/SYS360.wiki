@@ -4,3 +4,4 @@
 
 ## Module 1 - Cloud Architecture Concepts
 > [[Lab 1.1 Accessing AWS Sandbox]]
+> [[Lab 1.2 Key Pairs and Security Groups]]
