@@ -6,4 +6,5 @@
 > [[Lab 1.1 Accessing AWS Sandbox]]  
 > [[Lab 1.2 Key Pairs and Security Groups]]  
 > [[Lab 2.3 IAM]]  
-> [[Lab 3.1 AWS With CLI]]
+> [[Lab 3.1 AWS With CLI]]  
+> [[Lab 3.2 EC2 With CLI]]
