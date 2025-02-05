@@ -1,0 +1,19 @@
+# Querying Specific Information From EC2
+
+### Query instance IDs for running machines
+    aws ec2 describe-instances --filters Name=instance-state-name,Values=running --query "Reservations[*].Instances[*].InstanceId" --output text
+
+![image](https://github.com/user-attachments/assets/0c27f956-630f-4f2d-92af-e83555d71e13)
+
+### Query instance IDs and PublicIPs from running machines
+    aws ec2 describe-instances --filters Name=instance-state-name,Values=running --query "Reservations[*].Instances[*].{ID:InstanceId, PublicIP:PublicIpAddress}"
+
+![image](https://github.com/user-attachments/assets/7e60b29f-431f-40f5-9efa-0ab6a6e83334)
+
+### Query instance IDs and PublicIPs from running Windows machines
+    aws ec2 describe-instances --filters Name=instance-state-name,Values=running Name=platform-details,Values=Windows --query "Reservations[*].Instances[*].{ID:InstanceId, PublicIP:PublicIpAddress}"
+
+![image](https://github.com/user-attachments/assets/349d89e2-c94d-4a00-82e0-31e40e9bc752)
+
+## References
+Using filters - [link](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html#examples)
