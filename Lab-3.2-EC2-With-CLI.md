@@ -16,4 +16,18 @@
 ![image](https://github.com/user-attachments/assets/349d89e2-c94d-4a00-82e0-31e40e9bc752)
 
 ## References
+
 Using filters - [link](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html#examples)
+
+Using queries - [link](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Filtering.html#create-saved-filter-sets)
+> Queries use the JMESPath format for accessing JSON-like elements: [link](https://jmespath.org/tutorial.html)
+
+
+
+
+
+
+
+
+
+
