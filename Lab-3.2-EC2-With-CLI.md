@@ -41,6 +41,7 @@ Getting the password for the instance - [link](https://docs.aws.amazon.com/cli/l
 
 # Don't forget to terminate the instance!
 
+![image](https://github.com/user-attachments/assets/e1b422c8-ac81-4c39-8ef6-04cae18a0b78)
 
 
 
