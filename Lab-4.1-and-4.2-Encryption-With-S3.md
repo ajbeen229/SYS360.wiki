@@ -24,6 +24,10 @@ Now, when uploading a file, we have the ability to use the latter option and spe
 >
 > _File encryption with server-side key_
 
+# Working With Client-Provided Keys
+
+
+
 
 
 
