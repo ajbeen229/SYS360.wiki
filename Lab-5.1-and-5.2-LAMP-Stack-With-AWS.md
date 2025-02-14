@@ -53,6 +53,41 @@ Navigate to the page we just created to verify that it was created:
 
 # Further Implementation
 
+Start the mariadb server and run the following command to secure the database. Set a strong root password and reply yes to each prompt.
+
+```
+sudo mysql_secure_installation
+```
+
+> <img src=https://github.com/user-attachments/assets/f3bb9ff0-14c2-4929-918d-6a755f660e41 width=700>
+>
+> _MariaDB service running_
+
+Now we can install phpMyAdmin. This will allow use to manage the database in a more cohesive way. Run the following commands to install:
+
+```
+sudo yum install php-mbstring -y
+sudo systemctl restart httpd
+sudo systemctl restart php-fpm
+```
+
+Download a source package for the latest phpMyAdmin with **`wget`**.
+
+```
+wget https://www.phpmyadmin.net/downloads/phpMyAdmin-latest-all-languages.tar.gz
+mkdir phpmyAdmin
+tar -xvzf <packageName> -C phpMyAdmin --strip-components 1
+```
+
+Now, if everything was installed properly, we should be able to navigate to our PHP web service.
+> <img src=https://github.com/user-attachments/assets/4365e340-e3e0-4eaf-8a77-1ff4579877b6>
+>
+> _phpMyAdmin home page_
+
+
+
+
+
 
 
 
