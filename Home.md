@@ -10,4 +10,5 @@
 > [[Lab 3.2 EC2 With CLI]]  
 > [[Lab 4.1 and 4.2 Encryption With S3]]  
 > [[Lab 4.3 Working With EBS]]  
-> [[Lab 5.1 and 5.2 LAMP Stack With AWS]]
+> [[Lab 5.1 and 5.2 LAMP Stack With AWS]]  
+> [[Lab 6.2 DynamoDB]]
