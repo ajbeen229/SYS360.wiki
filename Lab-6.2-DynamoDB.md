@@ -30,6 +30,19 @@ In addition to a primary keys, we can create an index to allow us to run another
 >
 > _Using an indexed key to query instead of primary key_
 
+## Importing from S3
+
+We can also import data from S3 buckets into DynamoDB, using any of three different formats: JSON, Amazon Ion, or classic CSV. To do this, select 'Imports from S3' on the left side of the Dynamo console. Then, select the S3 bucket that holds the data (**Note**, this will attempt to import ALL data, so ensure all of the data is of one type). Finally, The partition key, and optionally the sort key, must be entered to enable querying.
+
+> <img src=https://github.com/user-attachments/assets/e21c0914-cb11-480b-8d32-75db0c6273dd width=800>
+>
+> _Importing from S3 into DynamoDB_
+
+Now, we can use the database just like any other! Below is an example of a query run on the table, just as before.
+
+> <img src=https://github.com/user-attachments/assets/f564f912-8cc0-4e60-a88f-1aba24fcabe2 height=700>
+>
+> _Running a query on the newly created database_
 
 
 
