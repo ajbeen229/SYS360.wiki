@@ -48,7 +48,7 @@ Now, we can use the database just like any other! Below is an example of a query
 
 In this lab, preformatted data was downloaded from the course page and uploaded to S3 without the knowledge of the contents. The import into DynamoDB was not complete, but AWS makes it very intuitive to figure out what happened. Following the trail of errors, we end up at CloudWatch under the `/error` stream. Here, we can see that two items failed to import because the partition key is missing from the data that was being imported. Each subset of data must include this partition key, otherwise the table's integrity is lost and incomplete.
 
-> <img src=https://github.com/user-attachments/assets/49f7fc6f-1884-4206-9c29-460c1ca84858 width=800>
+> <img src=https://github.com/user-attachments/assets/49f7fc6f-1884-4206-9c29-460c1ca84858 width=900>
 >
 > _Finding errors from DynamoDB in CloudWatch_
 
