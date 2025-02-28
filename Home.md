@@ -12,4 +12,5 @@
 > [[Lab 4.3 Working With EBS]]  
 > [[Lab 5.1 and 5.2 LAMP Stack With AWS]]  
 > [[Lab 6.2 DynamoDB]]  
-> [[Lab 8.1 TLS with LAMP]]
+> [[Lab 8.1 TLS with LAMP]]  
+> [[Lab 8.2 Let's Encrypt for TLS]]
