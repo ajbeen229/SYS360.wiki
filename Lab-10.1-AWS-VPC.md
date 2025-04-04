@@ -3,7 +3,7 @@
 
 ## Create a New Non-Default VPC
 
-For this lab, we are creating a VPC with one public subnet. Navigate to the VPC console and select 'Create VPC.' From here, we need to select 'VPC and more' to give us more configuration options. Make sure to give it a name, and configure the following options:
+For this lab, we are creating a VPC with one public subnet. Navigate to the VPC console and select **Create VPC**. From here, we need to select **VPC and more** to give us more configuration options. Make sure to give it a name, and configure the following options:
 * CIDR/24
 * 1 availability zone
 * 1 public subnet
@@ -47,15 +47,30 @@ Create a new instance and under network settings, select the VPC that we created
 >
 > _Selecting a VPC_
 
-After assigning the instance a VPC subnet, we can see that it gained a private IP address. By default, non-default VPCs 
+After assigning the instance a VPC subnet, we can see that it gained a private IP address. Non-default VPCs do not automatically get assigned a public IP address.
 
-![image](https://github.com/user-attachments/assets/89e00e6b-6e5a-4dd1-a809-eb0bd75fa94f)
+> <img src=https://github.com/user-attachments/assets/89e00e6b-6e5a-4dd1-a809-eb0bd75fa94f>
+>
+> _Instance created with VPC subnet_
 
+## Elastic IPs
 
-![image](https://github.com/user-attachments/assets/9556d052-4663-4ef3-a440-31cead2a54a8)
+To correct for this, we can assign the instance an _elastic IP_. This is a static IP address that can be allocated and reassigned as needed throughout the environment. With Amazon's free plan, only 5 elastic IPs can be created at once.
 
+Remaining within the VPC console, select **Elastic IPs**. Allocate a new Elastic IP, select it after creation, select **Actions**, then finally **Associate Elastic IP Address**. Associate this public IP address with the instance we created.
 
-![image](https://github.com/user-attachments/assets/3dd16361-cba8-4ae0-981b-bf9344c33a37)
+> <img src=https://github.com/user-attachments/assets/9556d052-4663-4ef3-a440-31cead2a54a8>
+>
+> _Assigning Elastic IP_
 
+## Example Usage With Web Server
 
-![image](https://github.com/user-attachments/assets/998c8e91-93a2-4a69-9804-4e438cc9e86e)
+After creating the instance and assigning it an Elastic IP, quickly spin up a web server on said instance. This lab used Apache. Since we associated the Elastic IP with this instance, we can access it from the web browser, as seen below. We can also use a DNS service such as DuckDNS to assign a subdomain to this Elastic IP.
+
+> <img src=https://github.com/user-attachments/assets/3dd16361-cba8-4ae0-981b-bf9344c33a37>
+>
+> _Accessing web server via Elastic IP_
+
+> <img src=https://github.com/user-attachments/assets/998c8e91-93a2-4a69-9804-4e438cc9e86e>
+>
+> _Accessing web server using subdomain from DuckDNS_
