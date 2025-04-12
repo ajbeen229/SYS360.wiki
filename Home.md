@@ -3,7 +3,7 @@
 > This wiki is dedicated to documenting the process and troubleshooting throughout _SYS-360: Cloud Admin with AWS_.
 
 ## Module 1 - Cloud Architecture Concepts
-> [[Lab 01-1 Accessing AWS Sandbox]]  
+> [[Lab 01\-1 Accessing AWS Sandbox]]  
 > [[Lab 01-2 Key Pairs and Security Groups]]  
 > [[Lab 02-3 IAM]]  
 > [[Lab 03-1 AWS With CLI]]  
